@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — SachCheck AI</title>
+<meta name="description" content="Frequently asked questions about SachCheck AI: pricing, accuracy, compression, Urdu lip-voice checks, privacy and more.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg3d"></canvas>
+<div class="glow a"></div><div class="glow b"></div>
+<header>
+  <div class="logo"><a href="index.html">Sach<span>Check</span> AI</a><small>URDU · HINDI · AI VIDEO DETECTOR</small></div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+  <nav class="main-nav" id="mainNav"><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html" class="active">FAQ</a><a href="contact.html">Contact</a></nav>
+  <div class="free-badge">100% FREE</div>
+</header>
+<main>
+<div class="page-hero"><div class="kicker">FAQ</div><h1>Questions, Answered <em>Honestly</em></h1><p>Including the uncomfortable ones about accuracy and limits.</p></div><div style="margin:40px 0"><details class="faq-item"><summary>Is SachCheck AI really free?</summary><p>Yes. Checking videos and images, evidence reports, batch checks, long videos and PDF downloads are free for the public with no daily limit and no sign-up. Future Business and Enterprise plans for organisations will fund the research; individuals will never be charged.</p></details><details class="faq-item"><summary>How accurate is it?</summary><p>Honestly: the current version does real on-device signal analysis, not a trained model. It measures actual frames and audio in your browser (frame change, noise, detail, colour, brightness, compression grid, voice energy), and it can still be fooled — our own test showed smooth AI-assembled video scoring as likely real. The trained Urdu/Hindi lip-voice model is on the roadmap, and results will be published with accuracy, precision, recall and false-positive rates. Treat today's score as an indicator, not proof.</p></details><details class="faq-item"><summary>Why does compression matter so much?</summary><p>WhatsApp, Instagram and YouTube squeeze every video. The fine pixel traces most detectors look for are erased by that squeezing, so a detector trained on original files fails on forwarded ones. SachCheck reports a WhatsApp-Proof Confidence level so you know how much the answer can be trusted, and the coming model will be trained on compressed copies deliberately.</p></details><details class="faq-item"><summary>What is the Urdu/Hindi lip-voice check?</summary><p>It measures whether a speaker's lips move with the Urdu or Hindi words you hear. AI dubbing and generation often get this wrong, and because it is a mismatch of meaning rather than pixels, compression cannot hide it. English lip-sync forensics exists; Urdu/Hindi is largely unresearched, which is why it is our focus.</p></details><details class="faq-item"><summary>What does the score mean?</summary><p>0–44 means likely real, 45–64 means uncertain, and 65–100 means likely AI-generated. Always read it together with the confidence level and the evidence findings, and verify important videos with the original source.</p></details><details class="faq-item"><summary>Can I check many videos at once?</summary><p>Yes. Select multiple files on the home page for a batch check. It is free, like everything else for the public.</p></details><details class="faq-item"><summary>Do you keep my uploaded videos?</summary><p>Analysis happens in your browser, on your device, and files are not uploaded to a server. When the public service launches, the privacy policy will be published here before any file leaves your device.</p></details><details class="faq-item"><summary>I am a journalist / company. Can I use this at scale?</summary><p>Business and Enterprise plans with API access are on the roadmap. Contact us through the contact page and we will keep you informed as they launch.</p></details></div><div class="cta-band"><h2>Check a Video Now — Free</h2>
+<p>No sign-up, no limits, no charges. Upload a video and get an evidence report in seconds.</p>
+<a class="btn btn-gold" href="index.html">Check Free Now</a></div>
+</main>
+<footer>
+  <div class="serif">SachCheck AI</div>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  Research by Abdul Rehman — Urdu/Hindi AI video detection, free for everyone.<br>
+  A score is an indicator, not final proof. For important decisions, verify with the original source.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>How It Works — SachCheck AI</title>
+<meta name="description" content="How SachCheck AI checks a video: voice, lip-voice match, compression confidence, frame consistency, and what the score means.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg3d"></canvas>
+<div class="glow a"></div><div class="glow b"></div>
+<header>
+  <div class="logo"><a href="index.html">Sach<span>Check</span> AI</a><small>URDU · HINDI · AI VIDEO DETECTOR</small></div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+  <nav class="main-nav" id="mainNav"><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html" class="active">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  <div class="free-badge">100% FREE</div>
+</header>
+<main>
+<div class="page-hero"><div class="kicker">How It Works</div><h1>Signs That Survive <em>Compression</em></h1><p>Other detectors hunt for fine pixel traces that WhatsApp and Instagram erase. SachCheck looks for meaning-level and movement-level signs that remain.</p></div><div class="steps" style="margin:40px 0">
+ <div class="step"><div class="num">1</div><h3>Upload</h3><p>Drop a video or image on the home page. No sign-up, no limits.</p></div>
+ <div class="step"><div class="num">2</div><h3>Voice Check</h3><p>Is the voice real or AI-generated? Real speech rises and falls naturally; AI speech is often too smooth.</p></div>
+ <div class="step"><div class="num">3</div><h3>Lip-Voice Match</h3><p>Urdu/Hindi forensic check: are the lips moving with the words you actually hear?</p></div>
+ <div class="step"><div class="num">4</div><h3>Compression Score</h3><p>How heavily the file has been compressed, and how reliable the verdict remains despite it.</p></div>
+ <div class="step"><div class="num">5</div><h3>Frame Consistency</h3><p>Do objects, walls, hands or faces suddenly change between frames? AI video often flickers.</p></div>
+ <div class="step"><div class="num">6</div><h3>Evidence Report</h3><p>Score, verdict, confidence, timeline markers and plain-language findings — listen, download as PDF, or share on WhatsApp.</p></div>
+ </div>
+ <div class="wide-card"><h2>The Signals We Examine</h2>
+ <table><tr><th>Signal</th><th>What it catches</th><th>Survives compression?</th></tr>
+ <tr><td><b>Lip-voice mismatch</b></td><td>Dubbed or AI-generated speech over a real or fake face</td><td>Yes — meaning-level sign</td></tr>
+ <tr><td><b>Voice prosody</b></td><td>Unnaturally smooth AI narration</td><td>Mostly yes</td></tr>
+ <tr><td><b>Frame consistency</b></td><td>Flicker, objects appearing or vanishing, faces shifting</td><td>Yes, at larger scales</td></tr>
+ <tr><td><b>Body and light errors</b></td><td>Wrong fingers, blink patterns, shadow direction, lighting mismatch</td><td>Yes</td></tr>
+ <tr><td><b>Metadata and encoder markers</b></td><td>Traces of AI tools, missing camera metadata</td><td>No — often stripped, so we never rely on it alone</td></tr>
+ <tr><td><b>Noise and frequency patterns</b></td><td>AI video that is smoother than any real camera</td><td>Partially — used as a supporting signal</td></tr></table></div>
+ <div class="wide-card"><h2>What the Score Means</h2>
+ <div class="score-bands">
+ <div class="band"><div class="n" style="color:var(--green)">0–44</div><p><b>Likely real.</b> The signs point to a genuine recording.</p></div>
+ <div class="band"><div class="n" style="color:var(--yellow)">45–64</div><p><b>Uncertain.</b> Mixed signs. Verify with the original source before trusting or sharing.</p></div>
+ <div class="band"><div class="n" style="color:var(--red)">65–100</div><p><b>Likely AI-generated.</b> The signs point to AI generation. Do not forward it as real.</p></div>
+ </div>
+ <p>The score is always shown with a <b>WhatsApp-Proof Confidence</b> level. A heavily compressed video produces a less certain answer, and we say so openly instead of pretending otherwise. A score is an indicator, not final proof.</p></div><div class="cta-band"><h2>Check a Video Now — Free</h2>
+<p>No sign-up, no limits, no charges. Upload a video and get an evidence report in seconds.</p>
+<a class="btn btn-gold" href="index.html">Check Free Now</a></div>
+</main>
+<footer>
+  <div class="serif">SachCheck AI</div>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  Research by Abdul Rehman — Urdu/Hindi AI video detection, free for everyone.<br>
+  A score is an indicator, not final proof. For important decisions, verify with the original source.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

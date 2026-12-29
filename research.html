@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research — SachCheck AI</title>
+<meta name="description" content="SachCheck AI research: the common weakness of all AI detectors, our Urdu/Hindi forensic approach, dataset and evaluation plan, and roadmap.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg3d"></canvas>
+<div class="glow a"></div><div class="glow b"></div>
+<header>
+  <div class="logo"><a href="index.html">Sach<span>Check</span> AI</a><small>URDU · HINDI · AI VIDEO DETECTOR</small></div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+  <nav class="main-nav" id="mainNav"><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html" class="active">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  <div class="free-badge">100% FREE</div>
+</header>
+<main>
+<div class="page-hero"><div class="kicker">Research</div><h1>The Weakness Every Detector Shares —<br>and How We <em>Attack It</em></h1><p>AI detectors exist, yet fake videos still spread. Our research targets exactly why they fail.</p></div><div class="wide-card"><h2>The Common Weakness</h2>
+ <ul>
+ <li><b>They only recognise the AI they were trained on.</b> A new model produces different traces, and the detector waves it through as real. Every new AI makes every detector older.</li>
+ <li><b>Compression erases their traces.</b> WhatsApp, Instagram and YouTube squeeze video, and the fine pixel signs detectors rely on disappear.</li>
+ <li><b>They never explain themselves.</b> A bare percentage gives journalists and courts nothing to trust.</li>
+ <li><b>They are weak on Urdu/Hindi.</b> Most research is English-first, while the videos spreading fastest in Pakistan and India are Urdu and Hindi.</li>
+ </ul></div>
+ <div class="wide-card"><h2>Our Approach</h2>
+ <h3>1. Urdu/Hindi Lip-Voice Forensics</h3>
+ <p>Measure whether the lips move with the Urdu/Hindi words being heard. This is a meaning-level mismatch, so compression cannot erase it. English lip-sync forensics exists; Urdu/Hindi does not — this is our strongest ground.</p>
+ <h3>2. WhatsApp-Proof Confidence</h3>
+ <p>Report not only the verdict but how much it can be trusted after compression. Training will include deliberately compressed copies so the model learns on the kind of video people actually forward.</p>
+ <h3>3. Evidence Reports People Can Understand</h3>
+ <p>Findings with timestamps, in plain language, with timeline markers, spoken playback and PDF export — built for the public, journalists and institutions alike.</p>
+ <h3>4. Free for the Public</h3>
+ <p>Features paid detectors charge for stay free for individuals. Sustainability comes later from organisational services, never from charging the public.</p></div>
+ <div class="wide-card"><h2>Dataset and Evaluation Plan</h2>
+ <table><tr><th>Data</th><th>Source</th><th>Target</th></tr>
+ <tr><td>Real Urdu/Hindi video</td><td>Own recordings, public datasets</td><td>2,000+ clips</td></tr>
+ <tr><td>AI video</td><td>Multiple AI tools, including our own productions</td><td>2,000+ clips</td></tr>
+ <tr><td>Compressed versions</td><td>WhatsApp / Instagram / YouTube levels of every clip</td><td>Every clip × 3</td></tr>
+ <tr><td>Lip-voice pairs</td><td>Genuine Urdu speakers plus AI-dubbed versions</td><td>500+ pairs</td></tr></table>
+ <p><b>The most important test is the unseen-AI test:</b> hold one AI tool's videos completely out of training, then test on them. That is the exact situation where every detector fails today. We will report accuracy, precision, recall, F1 and ROC-AUC, with the false-positive rate stated separately — calling a real video fake is the most dangerous error.</p></div>
+ <div class="wide-card"><h2>Roadmap</h2>
+ <ul>
+ <li><b>Phase 1 — Done:</b> research plan, heuristic detector v1, this web interface, first honest test results.</li>
+ <li><b>Phase 2:</b> dataset collection — real and AI Urdu/Hindi clips with compressed versions.</li>
+ <li><b>Phase 3:</b> Urdu/Hindi lip-voice forensic model.</li>
+ <li><b>Phase 4:</b> compression-aware training and unseen-AI evaluation.</li>
+ <li><b>Phase 5:</b> free public web service and organisational API.</li>
+ <li><b>Phase 6:</b> technical report and published results.</li>
+ </ul>
+ <p><b>Honest limits:</b> the current version is a heuristic demo, not a trained model, and our own test showed it can be fooled by smooth AI-assembled video. That failure is documented, and it is precisely what Phase 3 is built to fix. No detector can ever be 100% certain; our goal is the most trustworthy answer, with reasons, on the videos that actually spread.</p></div><div class="cta-band"><h2>Check a Video Now — Free</h2>
+<p>No sign-up, no limits, no charges. Upload a video and get an evidence report in seconds.</p>
+<a class="btn btn-gold" href="index.html">Check Free Now</a></div>
+</main>
+<footer>
+  <div class="serif">SachCheck AI</div>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  Research by Abdul Rehman — Urdu/Hindi AI video detection, free for everyone.<br>
+  A score is an indicator, not final proof. For important decisions, verify with the original source.
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

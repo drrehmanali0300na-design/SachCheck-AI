@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SachCheck AI — Is This Video Real or AI? Check Free</title>
+<meta name="description" content="SachCheck AI: Urdu/Hindi AI video detector. Detection that survives compression, evidence-based reports, completely free with no limits.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg3d"></canvas>
+<div class="glow a"></div><div class="glow b"></div>
+
+<header>
+  <div class="logo"><a href="index.html">Sach<span>Check</span> AI</a><small>URDU · HINDI · AI VIDEO DETECTOR</small></div>
+  <button class="menu-btn" id="menuBtn" type="button" aria-label="Menu">☰</button>
+  <nav class="main-nav" id="mainNav"><a href="index.html" class="active">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  <div class="free-badge">100% FREE</div>
+</header>
+
+<main>
+  <div class="hero" id="check">
+    <div class="kicker">The First Urdu AI Video Detector from Pakistan</div>
+    <h1>Is This Video Real<br>or Made by <em>AI</em>?</h1>
+    <p>Whether it arrived on WhatsApp or came from an Instagram reel, SachCheck AI tells you if a video is real or AI-generated, <b>with the reasons why</b>, in a clear evidence report. Completely free, with no limits.</p>
+
+    <div class="upload-wrap">
+      <div class="upload" id="drop">
+        <div class="icon">🎬</div>
+        <h2>Drop Your Video Here</h2>
+        <p>Drag &amp; drop, or tap to choose<br>Videos, images, long videos, many files at once — all free</p>
+        <br>
+        <button class="btn btn-gold" type="button">📁 Choose a File</button>
+        <input type="file" id="file" accept="video/*,image/*" multiple hidden>
+        <div class="batch-list" id="batchList"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="progress">
+    <h2>🔍 Checking Your Video...</h2>
+    <div class="pstep" data-step="0"><span class="dot">1</span> Extracting real frames from your video (on this device)</div>
+    <div class="pstep" data-step="1"><span class="dot">2</span> Frame consistency — flicker and sudden changes between frames</div>
+    <div class="pstep" data-step="2"><span class="dot">3</span> Noise, detail, colour and brightness measurements</div>
+    <div class="pstep" data-step="3"><span class="dot">4</span> Compression grid and voice energy analysis</div>
+    <div class="pstep" data-step="4"><span class="dot">5</span> Preparing your evidence report</div>
+    <div class="bar"><i id="barFill"></i></div>
+  </div>
+
+  <div id="result">
+    <h2>📋 SachCheck Report</h2>
+    <div class="dial-wrap">
+      <div class="dial">
+        <svg width="210" height="210">
+          <circle cx="105" cy="105" r="92" stroke="rgba(255,255,255,.12)" stroke-width="15" fill="none"/>
+          <circle id="dialArc" cx="105" cy="105" r="92" stroke="#f5b301" stroke-width="15" fill="none"
+                  stroke-linecap="round" stroke-dasharray="578" stroke-dashoffset="578"/>
+        </svg>
+        <div class="center"><div class="score" id="scoreNum">0</div><div class="of">AI SCORE / 100</div></div>
+      </div>
+      <div class="verdict">
+        <div class="v" id="verdictText">—</div>
+        <p id="verdictSub">—</p>
+        <div class="wp" id="wpBox"></div>
+      </div>
+    </div>
+
+    <video id="preview" controls playsinline></video>
+
+    <div class="timeline">
+      <h3>⏱️ Timeline — Red Markers Show Suspicious Moments</h3>
+      <div class="track" id="track"><div class="fill" id="trackFill"></div></div>
+      <div class="times"><span>0:00</span><span id="durLabel">0:00</span></div>
+    </div>
+
+    <div class="report">
+      <h3>🧾 Evidence Report</h3>
+      <div id="findings"></div>
+    </div>
+
+    <div class="actions">
+      <button class="btn btn-blue" id="speakBtn" type="button">🔊 Listen to Report</button>
+      <button class="btn btn-gold" id="pdfBtn" type="button">📄 PDF Download</button>
+      <a class="btn btn-ghost" id="waBtn" href="#" target="_blank" rel="noopener">💬 Share on WhatsApp</a>
+      <button class="btn btn-ghost" id="againBtn" type="button">↺ Check Another Video</button>
+    </div>
+    <p class="demo-note" id="demoNote"></p>
+  </div>
+
+  <div class="features" id="features">
+    <div class="card tilt"><div class="ic">🗣️</div><h3>Urdu Lip-Voice Check</h3>
+      <p>Measures whether Urdu/Hindi speech matches the movement of the lips — something English-only detectors do not do. Built to be strongest on videos from Pakistan and India.</p>
+      <span class="tag">ONLY ON SACHCHECK</span></div>
+    <div class="card tilt"><div class="ic">📱</div><h3>WhatsApp-Proof Score</h3>
+      <p>When a video is compressed, other detectors are fooled. We also tell you how much confidence you can place in the result.</p>
+      <span class="tag">ONLY ON SACHCHECK</span></div>
+    <div class="card tilt"><div class="ic">🧾</div><h3>Evidence Report</h3>
+      <p>Not just a number — see exactly what looks wrong and at which second, listen to the report aloud, or download it as a PDF.</p>
+      <span class="tag">FREE</span></div>
+    <div class="card tilt"><div class="ic">♾️</div><h3>No Limits</h3>
+      <p>Features others charge for — detailed reports, batch checks, long videos, voice plus video analysis — are all free here, always.</p>
+      <span class="tag">100% FREE</span></div>
+  </div>
+
+  <section class="block" id="how">
+    <h2>How It Works</h2>
+    <p class="sub">Other detectors look for fine pixel traces that compression erases. SachCheck looks for the signs that survive.</p>
+    <div class="steps">
+      <div class="step"><div class="num">1</div><h3>Voice Check</h3><p>Measures the natural rise and fall of the voice — AI voices are often unnaturally smooth.</p></div>
+      <div class="step"><div class="num">2</div><h3>Lip-Voice Match</h3><p>Are the lips moving with the words you hear, or with something else?</p></div>
+      <div class="step"><div class="num">3</div><h3>Compression Score</h3><p>How heavily the video has been compressed, and how reliable the answer remains despite it.</p></div>
+      <div class="step"><div class="num">4</div><h3>Evidence Report</h3><p>Every suspicious moment with its timestamp, in plain language journalists and the public can understand.</p></div>
+    </div>
+  </section>
+
+  <section class="block" id="research">
+    <h2>Research</h2>
+    <p class="sub">All AI detectors share one weakness: they only recognise the AI they were trained on, compression erases their traces, and they never explain their verdict. SachCheck AI is research aimed at exactly that weakness — Urdu/Hindi forensic checks, WhatsApp-proof confidence, and evidence-based reporting. Full details are in the project RESEARCH.md file.</p>
+    <div style="text-align:center"><a class="btn btn-blue" href="#check">Check Free Now</a></div>
+  </section>
+</main>
+
+<footer>
+  <div class="serif">SachCheck AI</div>
+  <nav><a href="index.html">Home</a><a href="features.html">Features</a><a href="how-it-works.html">How It Works</a><a href="research.html">Research</a><a href="pricing.html">Pricing</a><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></nav>
+  Research by Abdul Rehman — Urdu/Hindi AI video detection, free for everyone.<br>
+  A score is an indicator, not final proof. For important decisions, verify with the original source.
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
