@@ -1,5 +1,7 @@
 # SachCheck AI — Urdu/Hindi AI Video Detector
 
+
+**Live demo:** https://drrehmanali0300na-design.github.io/SachCheck-AI/
 **Is this video real, or made by AI? Check it free, with reasons.**
 
 SachCheck AI is a research project by **Abdul Rehman** (Full Stack Web
